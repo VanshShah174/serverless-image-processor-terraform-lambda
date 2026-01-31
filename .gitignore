@@ -112,16 +112,16 @@ requirements.txt
 *.backup
 *.old
 
-# Local test images
+# Local test images (but allow documentation images)
 test-images/
 sample-images/
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.tiff
-*.webp
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.bmp
+# *.tiff
+# *.webp
 
 # CloudFormation templates (if any)
 *.template

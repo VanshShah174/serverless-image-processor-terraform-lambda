@@ -9,6 +9,8 @@ A fully automated serverless image processing system that automatically processe
 
 ## 🏗️ Architecture Overview
 
+![Serverless Image Processor Architecture](architecture-diagram.png)
+
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
 │   Upload S3     │───▶│  Lambda Function │───▶│  Processed S3   │

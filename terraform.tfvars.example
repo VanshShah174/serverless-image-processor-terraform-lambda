@@ -1,0 +1,49 @@
+# Example Terraform Variables File
+# Copy this file to terraform.tfvars and customize as needed
+
+# AWS Region where resources will be created
+aws_region = "us-east-1"
+
+# Environment name (dev, staging, prod)
+environment = "dev"
+
+# Project name - used for resource naming
+project_name = "image-processor"
+
+# Tags to apply to all resources
+tags = {
+  Project     = "ServerlessImageProcessor"
+  Environment = "dev"
+  ManagedBy   = "Terraform"
+  Owner       = "YourName"
+  CostCenter  = "Development"
+}
+
+# Lambda function configuration
+lambda_timeout     = 60    # seconds (max 900)
+lambda_memory_size = 1024  # MB (128 - 10240)
+
+# CloudWatch log retention in days
+log_retention_days = 7
+
+# S3 bucket configuration
+enable_s3_versioning = true
+enable_s3_encryption = true
+
+# Optional: Custom bucket names (leave empty for auto-generated)
+# upload_bucket_name    = ""
+# processed_bucket_name = ""
+
+# Optional: Lambda layer configuration
+# pillow_layer_name = "custom-pillow-layer"
+
+# Development vs Production settings
+# For development:
+# - Lower memory and timeout
+# - Shorter log retention
+# - Basic encryption
+
+# For production:
+# - Higher memory and timeout
+# - Longer log retention
+# - Advanced encryption with KMS
